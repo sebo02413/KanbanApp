@@ -1,0 +1,4 @@
+# Ignorowanie plików konfiguracyjnych IntelliJ IDEA
+.idea/
+*.iml
+*.log
